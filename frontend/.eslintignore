@@ -1,0 +1,7 @@
+# Ignore generated and vendored directories
+.next/
+out/
+build/
+node_modules/
+coverage/
+public/

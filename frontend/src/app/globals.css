@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 19 22 31;
+    --foreground: 226 232 240;
+    --muted: 30 33 48;
+  }
+
+  body {
+    @apply bg-[#131722] text-slate-200 antialiased;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  * {
+    @apply border-slate-700;
+  }
+
+  /* Custom scrollbar styling for dark chart panels */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-slate-600;
+  }
+}

@@ -1,0 +1,10 @@
+# Ignore generated / vendored files that don't need formatting
+.next/
+out/
+build/
+node_modules/
+coverage/
+public/
+*.min.js
+*.min.css
+package-lock.json

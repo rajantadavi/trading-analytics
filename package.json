@@ -1,0 +1,16 @@
+{
+  "name": "trading-analytics",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "lint": "concurrently --names FE,BE --prefix-colors cyan,yellow \"cd frontend && npm run lint\" \"cd backend && make lint\"",
+    "format": "concurrently --names FE,BE --prefix-colors cyan,yellow \"cd frontend && npm run format\" \"cd backend && make format\"",
+    "check": "concurrently --names FE,BE --prefix-colors cyan,yellow \"cd frontend && npm run type-check\" \"cd backend && make check\"",
+    "test": "concurrently --names FE,BE --prefix-colors cyan,yellow \"cd frontend && npm test -- --passWithNoTests\" \"cd backend && python3 -m pytest tests/ -v --tb=short\"",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

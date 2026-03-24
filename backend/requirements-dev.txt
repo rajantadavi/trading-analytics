@@ -1,0 +1,19 @@
+black==24.10.0
+isort==5.13.2
+flake8==7.1.1
+mypy==1.13.0
+pre-commit==4.0.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
+
+# Security scanning
+bandit==1.8.0
+
+# mypy type stubs for third-party libraries
+types-passlib
+types-python-jose
+pandas-stubs
